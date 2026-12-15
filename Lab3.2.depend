@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1797348497 source:d:\Список Лабораторних інфа\lab3.2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<time.h>
+
